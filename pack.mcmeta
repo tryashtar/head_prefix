@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Gives players a chat prefix of their own head",
+    "min_format": 85,
+    "max_format": 85
+  }
+}
